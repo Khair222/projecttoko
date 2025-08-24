@@ -1,0 +1,11 @@
+<script>
+    //setting dulu rupiahnya
+formatRp = new Intl.NumberFormat('id-ID', {
+    style: 'currency',
+    currency: 'IDR',
+    minimumFractionDigits: 0,//membuang angka desimal
+    maximumFractionDigits: 0
+    });
+
+    document.write(formatRp.format(100) )
+</script>

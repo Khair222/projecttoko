@@ -1,0 +1,31 @@
+* { box-sizing: border-box; margin: 0; padding: 0;}
+body, html {height: 100%; }
+body { margin: 0; padding: 0; font-family: Arial; 
+} /* display grid untuk diarah  kebawah membagi  dua */
+
+#biru {background-color: blue;  
+    padding: 17px;} /* padding untuk membuat jarak teks antar kotak */
+span{color: white;}/* warna pada teks*/
+#birumuda{background-color: aqua; padding: 15px;
+        display: flex;}/* # penanda untuk berdiri sendiri dan flex induk yang untuk menyatukan sebuah anaknya */
+/* spasi si antara selector, artinya, targetnya adalah anaknya*/
+#birumuda img {height: 40px;}
+
+nav.top {display: flex; 
+        align-items: center;
+    background-color: aqua;}/*supaya ketengah teksnya  dari menu menggunakan display flex dan aligh-item*/
+.menu{ margin: 0 30px;
+    text-decoration: none;
+    color: black;
+    font-family: Arial; }/* di bagian none itu gk ada dan menghilangkan garis bawah*/
+.menu:hover { color: blueviolet;
+    font-weight: bold;
+    text-decoration: underline;}/* ketika mouse lewat diatas link dia akan berubah warna*/
+
+nav { background-color: #666a6b; padding: 10px;}
+main {background-color:  #ddd; padding: 10px; 
+    display: flex; 
+    flex-wrap: wrap;}
+.produk{ border: 1px solid #000; padding: 10px; margin: 10px;
+    width: 300px; height: 300px; }
+.produk img{ width: 100px; height: 100px; }
